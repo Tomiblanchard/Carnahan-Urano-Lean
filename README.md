@@ -4,8 +4,6 @@
 
 Partial Lean 4.37.0 formalization accompanying the manuscript on [Carnahan and Urano, Conjecture 1.1](https://arxiv.org/abs/2111.09404). The paper studies elementary abelian subgroups of the Monster of orders eight and sixteen.
 
-[Manuscript on Hexagon](https://hexagonmath.org/2612.05364v1) · [Formalizations on Hexagon](https://hexagonmath.org/2612.05364v1#formalizations)
-
 ## The result submitted for comparison
 
 [Challenge.lean](Challenge.lean) states **MoonshineEta.coincidence** independently using Mathlib. [Solution.lean](Solution.lean) proves the same statement from [Group.lean](Group.lean). The sole placeholder in the challenge is intentional. The solution imports no challenge declaration. The [configuration](comparator.json) compares just this theorem.
