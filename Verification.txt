@@ -1,0 +1,103 @@
+Checked 15 SHA-256 entries.
+Mathlib b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+
+Tate.lean 0d7029b0bf383e85e7a6a942701595d00fbc1e96cb0b8c4c3e83fddeb2b40073
+'IntegralMoonshine.model_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Model.same_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Model.tensor_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Model.tensor_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Model.sum_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Fixed.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Flags.lean 6e97948b6996ef5c5569f114d30ece3f2dac8605d6b9020d0ba4d6fc5a26da99
+'IntegralMoonshine.Family.iso_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Family.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Family.multiplicative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Family.unit_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Family.fixed_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Permutation.lean f1abb81eb09d0c41c38043f113b569a8f67f109abb8cd79b8800f366762934f6
+'IntegralMoonshine.Moves.fixed_count' depends on axioms: [propext, choice, Quot.sound]
+
+Transfer.lean 81ca047b60a1bbb7ba0385f14316c908561deff37f7b19fd34f33151d8960e7e
+'IntegralMoonshine.Link.ofFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Link.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Link.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Link.transferred_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Lift.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Finite.lean af58789e79f9aca3648a7b3d788e018b044483a2e2e3a1d181e59b9b97782b42
+'IntegralMoonshine.FiniteChecks.design' does not depend on any axioms
+'IntegralMoonshine.FiniteChecks.triples' does not depend on any axioms
+'IntegralMoonshine.FiniteChecks.pivot' depends on axioms: [propext, Classical.choice]
+'IntegralMoonshine.FiniteChecks.preserve' depends on axioms: [propext, Classical.choice]
+'IntegralMoonshine.FiniteChecks.orbit_check' depends on axioms: [propext, Classical.choice]
+'IntegralMoonshine.FiniteChecks.fusion' does not depend on any axioms
+'IntegralMoonshine.FiniteChecks.outer_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.FiniteChecks.a2_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.FiniteChecks.eta' does not depend on any axioms
+'IntegralMoonshine.FiniteChecks.cusps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.FiniteChecks.genera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.FiniteChecks.unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.FiniteChecks.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.FiniteChecks.isometry_mod_three' depends on axioms: [propext, Classical.choice]
+'IntegralMoonshine.FiniteChecks.isometry_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.FiniteChecks.degreeTwelve' does not depend on any axioms
+
+Cusp.lean 070400e6342b4b7dc4b56c7a32510addd9704047df4fb27906fa6217ad89c1fa
+'IntegralMoonshine.Cusp.unique_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Cusp.five_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PoleTrace.lean 2415c84a6f2b67e59b95a65769f7347966d3cd12b765e57f074be3548834a19d
+'IntegralMoonshine.PoleTrace.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.PoleTrace.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Eta.lean 52b391b6560f2173cce176b1df5e1186c16eaf9bccada47d709abe3e86f956b8
+'IntegralMoonshine.Eta.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.main_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.inverse_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Group.lean d9d18aee4dc3d7144cc092f2da0253dc48bbd85efb8a64d055fc3a4315f66edf
+'IntegralMoonshine.Eta.force_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.trace_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.no_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.inequivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.bounded_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralMoonshine.Eta.value_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lines.lean a71b3a49c1367fb9af3b0343e0e15a634c401987bf1d8c2706b2a14048ce1859
+'MoonshineReview.close_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.short_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.unit_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SignedModes.lean 19cf78f4bb0e78ba424ebb4403898416add4b5b47e8301b9b862fd912b703038
+'MoonshineReview.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.signed_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.band_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.all_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.twelve' depends on axioms: [propext, Quot.sound]
+'MoonshineReview.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.commute_pow_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.nil_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.projected_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.from_grading' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Coordinates.lean b7835aced2e559b82fc1590ee868ef182a5cd52a5250ba25d5806d3c18ab0e8b
+'MoonshineReview.no_hidden_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.select_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.isolate_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Paths.lean 4eba34dc05fd9cd514b83ac9d13bd09d592b319bef0058d34a346077aa1cdf51
+'MoonshineReview.Off.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.return_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MoonshineReview.each_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean passed 13 modules and 72 axiom reports.
