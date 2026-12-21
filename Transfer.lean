@@ -1,6 +1,10 @@
+module
 /- Reduction at a later inverter. The earlier operations may be arbitrary
    commuting involutions centralizing the order-three map. Lean 4.37. -/
-import Permutation
+public import Permutation
+
+@[expose] public section
+
 
 noncomputable section
 open LinearMap

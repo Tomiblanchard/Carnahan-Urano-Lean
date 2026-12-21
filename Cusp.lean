@@ -1,9 +1,13 @@
+module
 /- The analytic obstruction on the positive imaginary axis, with t=2π Im τ.
    This file assumes the indicated Fourier asymptotics; it does not assume
    a modular subgroup or a classification of modular functions. -/
-import Mathlib.Analysis.SpecialFunctions.Exp
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
+public import Mathlib.Analysis.SpecialFunctions.Exp
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
+
 open Filter Topology
 open scoped Real
 noncomputable section

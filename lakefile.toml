@@ -1,0 +1,19 @@
+name = "MoonshineEta"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution", "Group", "PoleTrace", "Eta", "Cusp"]
+
+[[lean_lib]]
+name = "Supplement"
+roots = ["Finite", "Tate", "Flags", "Permutation", "Transfer", "SignedModes", "Coordinates", "Lines", "Paths"]

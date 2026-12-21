@@ -1,10 +1,14 @@
-import Mathlib.Algebra.CharP.Lemmas
-import Mathlib.Algebra.Module.End
-import Mathlib.Algebra.Module.Submodule.Basic
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Algebra.Algebra.Subalgebra.Basic
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+public import Mathlib.Algebra.CharP.Lemmas
+public import Mathlib.Algebra.Module.End
+public import Mathlib.Algebra.Module.Submodule.Basic
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Algebra.Subalgebra.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
+
 
 /- Projection on a graded Heisenberg representation. The last theorem
    uses only the grading, oscillators and degree-zero stability on the chosen

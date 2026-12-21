@@ -1,0 +1,84 @@
+version: v0.4
+project:
+  name: "An eta quotient in integral Moonshine fails to separate orbits"
+  description: >-
+    For F(z) = η(4z)η(8z)³ / (η(2z)²η(16z)η(32z)), let A be a subgroup of SL₂(ℝ)
+    preserving F on the upper half-plane. Assume that A contains the unit translation
+    and a lower unipotent with positive lower left entry, and that A intersects
+    an integral matrix subgroup in a subgroup of finite index in A.
+    We prove that F takes the same value at two points on the positive imaginary
+    axis in distinct A-orbits. This is an analytic obstruction to the Hauptmodul
+    property for the order-sixteen series. The comparison concerns this explicit
+    function only. The construction of the series from integral Moonshine remains
+    outside the formal claim.
+  authors: ["Tomi Blanchard", "Selim Chehimi"]
+  responsible_maintainers: ["Tomi Blanchard"]
+  license: Apache-2.0
+sources:
+  - title: "Nonseparation on the imaginary axis for the order-sixteen eta quotient"
+    type: original-proof
+    authors: ["Tomi Blanchard", "Selim Chehimi"]
+    relationship: other
+    location: "Group.lean, IntegralMoonshine.Eta.inequivalent"
+    note: >-
+      A companion argument developed with the manuscript. We make no priority claim.
+  - title: "Counterexamples to the Carnahan–Urano conjecture"
+    authors: ["Tomi Blanchard", "Selim Chehimi"]
+    id: "hexagon:2612.05364"
+    location: "Theorem 1.1 and Sections 1–2"
+    type: paper
+    relationship: background
+    note: >-
+      Submitted to Hexagon. The paper states the quotient and uses a shorter cusp
+      argument. The two-point theorem is a separate proof of the analytic obstruction.
+  - title: "Monstrous moonshine for integral group rings"
+    authors: ["Scott Carnahan", "Satoru Urano"]
+    id: "https://arxiv.org/abs/2111.09404"
+    type: paper
+    location: "Conjecture 1.1"
+    relationship: background
+    note: "Motivation for studying separation of orbits by this series."
+    author_endorsement: not-contacted
+classification:
+  arxiv: ["math.NT", "math.QA"]
+  msc2020: ["11F20", "11F22"]
+status:
+  scope: "One analytic theorem about an explicit eta quotient."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: MoonshineEta.coincidence
+      file: Solution.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: comparator.json
+      literature_dependencies: []
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI Codex"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Agent-led development with Lean 4.37.0 and Mathlib. The agent derived
+        the approach, drafted and iterated the Lean proofs, ran local builds,
+        and prepared the registry statement and metadata. The exact underlying
+        model snapshot for every session was not independently recorded.
+      prompting_notes: >-
+        The authors requested a test of the integral Moonshine conjecture,
+        checks of the proposed examples and publication of the checked parts.
+  notes: >-
+    The mathematical exposition and formal proofs were primarily AI-generated.
+    Local checks used the Lean compiler and axiom reports. No external verification
+    service was assumed to have approved the result.
+fidelity:
+  divergences: >-
+    Only the explicit analytic nonseparation statement is compared. The proof
+    does not formalize modular curves, the VOA realization or the second example.
+    The only deliberate placeholder is the statement in Challenge.lean.
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    No human review or understanding of the proof is claimed. The Lean build
+    and agent checks are separate from independent mathematical review.

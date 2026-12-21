@@ -1,11 +1,15 @@
+module
 /- Ordered characteristic-two cohomology, Lean 4.37 and Mathlib.
    The splitting is an actual model for fixed vectors modulo boundaries.
    All vector spaces below are unrestricted unless finite dimensions are stated. -/
-import Mathlib.LinearAlgebra.TensorProduct.Basis
-import Mathlib.LinearAlgebra.Projection
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.LinearAlgebra.Quotient.Basic
-import Mathlib.Tactic.Abel
+public import Mathlib.LinearAlgebra.TensorProduct.Basis
+public import Mathlib.LinearAlgebra.Projection
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.LinearAlgebra.Quotient.Basic
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
+
 open LinearMap TensorProduct
 
 noncomputable section

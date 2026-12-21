@@ -1,5 +1,9 @@
+module
 /- Small exact calculations in the manuscript. Lean 4.37, Std only. -/
-import Std
+public import Std
+
+@[expose] public section
+
 namespace IntegralMoonshine.FiniteChecks
 set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000

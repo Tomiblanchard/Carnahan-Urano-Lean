@@ -1,5 +1,9 @@
+module
 /- Ordered characteristic-two cohomology for a permuted basis. -/
-import Flags
+public import Flags
+
+@[expose] public section
+
 noncomputable section
 open Classical
 namespace IntegralMoonshine

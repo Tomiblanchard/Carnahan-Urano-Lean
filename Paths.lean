@@ -1,13 +1,17 @@
-import Coordinates
-import Mathlib.LinearAlgebra.Dimension.Finite
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Data.Finset.Card
-import Mathlib.Algebra.BigOperators.Group.List.Basic
-import Mathlib.Algebra.Module.Pi
-import Mathlib.Tactic.Module
-import Mathlib.Tactic.Abel
+module
+public import Coordinates
+public import Mathlib.LinearAlgebra.Dimension.Finite
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
+public import Mathlib.Algebra.Module.Pi
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
+
 
 namespace MoonshineReview
 

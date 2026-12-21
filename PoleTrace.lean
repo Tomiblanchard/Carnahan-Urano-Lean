@@ -1,8 +1,12 @@
+module
 /- The second cusp obstruction using traces of powers, Lean 4.37. -/
-import Mathlib.Data.Matrix.Basic
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Analysis.SpecialFunctions.Exp
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Analysis.SpecialFunctions.Exp
+
+@[expose] public section
+
 
 noncomputable section
 namespace IntegralMoonshine.PoleTrace

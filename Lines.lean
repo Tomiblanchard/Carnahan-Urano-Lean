@@ -1,8 +1,12 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.Prime.Defs
-import Mathlib.Algebra.Ring.Hom.Defs
-import Mathlib.Algebra.Field.Basic
-import Mathlib.Data.Nat.Basic
+module
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Prime.Defs
+public import Mathlib.Algebra.Ring.Hom.Defs
+public import Mathlib.Algebra.Field.Basic
+public import Mathlib.Data.Nat.Basic
+
+@[expose] public section
+
 
 /- The arithmetic of the isolated short characters, and the integral scale.
    The three distances are squared lengths. The form on the source line

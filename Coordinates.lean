@@ -1,11 +1,15 @@
-import SignedModes
-import Mathlib.Algebra.BigOperators.GroupWithZero.Action
-import Mathlib.Tactic.Module
-import Mathlib.Algebra.CharP.Lemmas
-import Mathlib.Algebra.Module.End
-import Mathlib.Algebra.Module.Submodule.Basic
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
+module
+public import SignedModes
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Action
+public import Mathlib.Tactic.Module
+public import Mathlib.Algebra.CharP.Lemmas
+public import Mathlib.Algebra.Module.End
+public import Mathlib.Algebra.Module.Submodule.Basic
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
+
 
 namespace MoonshineReview
 variable {I K : Type*} [Field K]

@@ -1,6 +1,10 @@
+module
 /- Iterated (ordered) characteristic-two cohomology, any number of generators.
    Mathlib, Lean 4.37.  Import Tate from the same packet. -/
-import Tate
+public import Tate
+
+@[expose] public section
+
 
 open LinearMap TensorProduct
 noncomputable section

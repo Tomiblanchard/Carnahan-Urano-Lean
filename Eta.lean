@@ -1,7 +1,11 @@
+module
 /- Direct Mathlib verification of the slope forced by the actual eta quotient.
    No hypothesis about the growth of the eta product. Lean 4.37. -/
-import Mathlib.NumberTheory.ModularForms.Discriminant
-import Cusp
+public import Mathlib.NumberTheory.ModularForms.Discriminant
+public import Cusp
+
+@[expose] public section
+
 
 open Filter
 open ModularForm (eta eta_comp_eq_csqrt_I_inv differentiableOn_tprod_one_sub_pow)

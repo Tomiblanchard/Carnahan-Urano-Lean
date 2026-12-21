@@ -1,8 +1,12 @@
+module
 /- Group-theoretic end of the argument for the actual eta quotient.
    A finite-index integral subgroup suffices. Lean 4.37. -/
-import Eta
-import PoleTrace
-import Mathlib.GroupTheory.Index
+public import Eta
+public import PoleTrace
+public import Mathlib.GroupTheory.Index
+
+@[expose] public section
+
 
 open Matrix Matrix.SpecialLinearGroup
 open scoped MatrixGroups
